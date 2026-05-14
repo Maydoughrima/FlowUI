@@ -27,7 +27,9 @@ export default function Button({
       "bg-transparent text-primary border border-primary hover:bg-secondary-hover active:bg-secondary-active active:text-primary-active",
     ghost:
       "bg-transparent text-text hover:bg-ghost-hover hover:text-primary active:bg-ghost-active active:text-primary-active",
-    ghostOutline: "bg-transparent text-primary underline underline-offset-4",
+    ghostOutline:
+      "bg-transparent text-primary underline underline-offset-4 cursor-pointer",
+    pill: "relative overflow-hidden border border-border bg-transparent text-text isolate before:absolute before:inset-0 before:-z-10 before:bg-accent-purple before:translate-y-full before:transition-transform before:duration-300 before:ease-out hover:text-bg hover:before:translate-y-0 data-[active=true]:bg-primary-hover data-[active=true]:text-bg",
   };
   return (
     <Component
